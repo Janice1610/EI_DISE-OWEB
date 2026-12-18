@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Inicio | Amigo Dog</title>
+    <link rel="icon" href="img/favicon.png" type="image/png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="estilo.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary barra">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html"><img src="img/perro.jpg" class="logo rounded-circle" alt="Logo de Amigo Dog"> Amigo Dog</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Mostrar menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contactos.html">Contactos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="servicio.html">Servicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="noticias.html">Noticias</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header>
+        <div id="carruselInicio" class="carousel slide">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carruselInicio" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Diapositiva 1"></button>
+                <button type="button" data-bs-target="#carruselInicio" data-bs-slide-to="1" aria-label="Diapositiva 2"></button>
+                <button type="button" data-bs-target="#carruselInicio" data-bs-slide-to="2" aria-label="Diapositiva 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="img/portada3.jpg" class="d-block w-100 carrusel-img" alt="Perro border collie en un circuito de agility">
+                </div>
+                <div class="carousel-item">
+                    <img src="img/portada2.jpg" class="d-block w-100 carrusel-img" alt="Perro nadando en la piscina">
+                </div>
+                <div class="carousel-item">
+                    <img src="img/agility.jpg" class="d-block w-100 carrusel-img" alt="Entrenador con un perro en un circuito de agility">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carruselInicio" data-bs-slide="prev" aria-label="Anterior">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carruselInicio" data-bs-slide="next" aria-label="Siguiente">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="container text-center mt-5 mb-5">
+            <h1 class="text-uppercase fw-bold">Amigo Dog</h1>
+            <p class="lead">Grandes aventuras comienzan con confianza. En Amigo Dog, crecemos juntos, fortalecemos vínculos y convertimos cada reto en un nuevo aprendizaje.</p>
+            <p class="text-muted">Tu mejor amigo en las mejores manos.</p>
+            <a class="btn btn-success" href="contactos.html">Contáctanos</a>
+            <a class="btn btn-outline-secondary" href="nosotros.html">Conócenos</a>
+        </section>
+
+        <section class="container mb-5">
+            <h2 class="text-center text-uppercase fw-bold mb-4">Nuestros servicios</h2>
+            <div class="row g-3">
+            <div class="col-12 col-md-4">
+                <div class="card h-100">
+                    <img src="img/portada2.jpg" class="card-img-top tarjeta-img" alt="Perro nadando en la piscina">
+                    <div class="card-body text-center">
+                        <h5 class="card-title text-uppercase fw-bold">Socialización</h5>
+                        <p class="card-text text-muted">Actividades de socialización, juegos con pelotas, recorridos por laberintos y piscina.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="card h-100">
+                    <img src="img/agility.jpg" class="card-img-top tarjeta-img" alt="Perro en un circuito de agility">
+                    <div class="card-body text-center">
+                        <h5 class="card-title text-uppercase fw-bold">Agility</h5>
+                        <p class="card-text text-muted">Entrenamiento y participación en competencias nacionales e internacionales.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="card h-100">
+                    <img src="img/portada3.jpg" class="card-img-top tarjeta-img" alt="Perro border collie en un circuito">
+                    <div class="card-body text-center">
+                        <h5 class="card-title text-uppercase fw-bold">Entrenamiento</h5>
+                        <p class="card-text text-muted">Dinámicas de entrenamiento para sacar lo mejor de tu perro.</p>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pie text-center text-white p-4">
+        <p class="mb-2">&copy; 2026 Amigo Dog. Tu mejor amigo en las mejores manos.</p>
+        <a href="https://x.com/Escuela_Perros" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="bi bi-twitter-x"></i></a>
+        <a href="https://www.facebook.com/share/18e3Pw54XY/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+        <a href="https://www.instagram.com/escuelacaninaasty?vrfl=MWcydzczY296Zzl2NA==" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+        <a href="https://www.tiktok.com/@roel7849?_r=1&amp;_t=ZS-9AmHIoZy7rI" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

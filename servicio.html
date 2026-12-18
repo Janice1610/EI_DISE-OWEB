@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+
+<html lang="es"> <head>     <meta charset="UTF-8">     <meta name="viewport" content="width=device-width, initial-scale=1">     <title>Servicios | Amigo Dog</title>
+
+
+<link rel="icon" href="img/favicon.png" type="image/png">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+<link href="estilo.css" rel="stylesheet">
+
+
+</head>
+
+<body>
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-body-tertiary barra">
+    <div class="container-fluid">
+
+        <a class="navbar-brand" href="index.html">
+            <img src="img/perro.jpg" class="logo rounded-circle" alt="Logo de Amigo Dog">
+            Amigo Dog
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#menuPrincipal" aria-controls="menuPrincipal"
+                aria-expanded="false" aria-label="Mostrar menú">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Inicio</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contactos.html">Contactos</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="nosotros.html">Nosotros</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="blog.html">Blog</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="servicio.html">Servicio</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="noticias.html">Noticias</a>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+
+<main>
+
+    <section class="container py-5">
+
+        <!-- TITULO -->
+        <div class="text-center mb-5">
+
+            <h1 class="text-uppercase fw-bold">
+                Nuestros servicios
+            </h1>
+
+            <p class="text-muted">
+                Descubre nuestras actividades y experiencias diseñadas para el bienestar y aprendizaje de tu mejor amigo.
+            </p>
+
+            <button type="button" class="btn btn-outline-success btn-sm"
+                    data-bs-toggle="popover"
+                    data-bs-title="Amigo Dog"
+                    data-bs-content="Trabajamos para fortalecer el vínculo entre las mascotas y sus familias mediante actividades recreativas y entrenamiento.">
+                <i class="bi bi-info-circle"></i>
+                Información sobre nuestros servicios
+            </button>
+
+        </div>
+
+
+        <ul class="nav nav-tabs mb-4" id="serviciosTabs" role="tablist">
+
+            <li class="nav-item" role="presentation">
+
+                <button class="nav-link active" id="servicios-tab"
+                        data-bs-toggle="tab" data-bs-target="#servicios"
+                        type="button" role="tab">
+
+                    <i class="bi bi-award-fill"></i>
+                    Nuestros servicios
+
+                </button>
+
+            </li>
+
+            <li class="nav-item" role="presentation">
+
+                <button class="nav-link" id="actividades-tab"
+                        data-bs-toggle="tab" data-bs-target="#actividades"
+                        type="button" role="tab">
+
+                    <i class="bi bi-balloon-fill"></i>
+                    Actividades
+
+                </button>
+
+            </li>
+
+        </ul>
+
+
+        
+        <div class="tab-content">
+
+
+            
+            <div class="tab-pane fade show active" id="servicios" role="tabpanel">
+
+                <h3 class="h4 fw-bold mb-4">
+                    <i class="bi bi-heart-fill"></i>
+                    Servicios para tu mascota
+                </h3>
+
+                <div class="row g-4">
+
+
+                    <div class="col-12 col-md-6 col-lg-4">
+
+                        <div class="card h-100 shadow-sm">
+
+                            <img src="img/portada2.jpg"
+                                 class="card-img-top tarjeta-img"
+                                 alt="Perro disfrutando de actividades recreativas">
+
+                            <div class="card-body d-flex flex-column">
+
+                                <h5 class="card-title text-uppercase fw-bold">
+                                    Socialización
+                                </h5>
+
+                                <p class="card-text text-muted">
+                                    Actividades que ayudan a fortalecer la confianza de los perros mediante juegos y experiencias compartidas.
+                                </p>
+
+                                <div class="mt-auto">
+
+                                    <button type="button"
+                                            class="btn btn-success btn-sm"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#fichaModal"
+                                            data-titulo="Socialización"
+                                            data-imagen="img/portada2.jpg"
+                                            data-descripcion="Ofrecemos actividades de socialización para que los perros puedan compartir experiencias, jugar y relacionarse en un entorno recreativo."
+                                            data-icono="bi-people-fill">
+
+                                        <i class="bi bi-card-text"></i>
+                                        Ver ficha
+
+                                    </button>
+
+                                    <button type="button"
+                                            class="btn btn-outline-secondary btn-sm"
+                                            data-bs-toggle="tooltip"
+                                            data-bs-title="Conoce nuestras actividades de socialización">
+
+                                        <i class="bi bi-info-circle"></i>
+
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="col-12 col-md-6 col-lg-4">
+
+                        <div class="card h-100 shadow-sm">
+
+                            <img src="img/agility.jpg"
+                                 class="card-img-top tarjeta-img"
+                                 alt="Perro realizando un circuito de agility">
+
+                            <div class="card-body d-flex flex-column">
+
+                                <h5 class="card-title text-uppercase fw-bold">
+                                    Agility
+                                </h5>
+
+                                <p class="card-text text-muted">
+                                    Entrenamiento mediante circuitos y obstáculos que estimulan la coordinación y agilidad de los perros.
+                                </p>
+
+                                <div class="mt-auto">
+
+                                    <button type="button"
+                                            class="btn btn-success btn-sm"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#fichaModal"
+                                            data-titulo="Agility"
+                                            data-imagen="img/agility.jpg"
+                                            data-descripcion="El Agility es una disciplina deportiva en la que los perros recorren circuitos con obstáculos. Permite desarrollar coordinación, agilidad y fortalecer la comunicación con su entrenador."
+                                            data-icono="bi-trophy-fill">
+
+                                        <i class="bi bi-card-text"></i>
+                                        Ver ficha
+
+                                    </button>
+
+                                    <button type="button"
+                                            class="btn btn-outline-secondary btn-sm"
+                                            data-bs-toggle="tooltip"
+                                            data-bs-title="Descubre el entrenamiento de Agility">
+
+                                        <i class="bi bi-info-circle"></i>
+
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    
+                    <div class="col-12 col-md-6 col-lg-4">
+
+                        <div class="card h-100 shadow-sm">
+
+                            <img src="img/portada3.jpg"
+                                 class="card-img-top tarjeta-img"
+                                 alt="Perro participando en una actividad de entrenamiento">
+
+                            <div class="card-body d-flex flex-column">
+
+                                <h5 class="card-title text-uppercase fw-bold">
+                                    Entrenamiento
+                                </h5>
+
+                                <p class="card-text text-muted">
+                                    Dinámicas de aprendizaje orientadas a desarrollar habilidades y mejorar la comunicación con tu perro.
+                                </p>
+
+                                <div class="mt-auto">
+
+                                    <button type="button"
+                                            class="btn btn-success btn-sm"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#fichaModal"
+                                            data-titulo="Entrenamiento"
+                                            data-imagen="img/portada3.jpg"
+                                            data-descripcion="Realizamos dinámicas de entrenamiento que buscan desarrollar las habilidades de cada perro mediante actividades progresivas y experiencias positivas."
+                                            data-icono="bi-lightbulb-fill">
+
+                                        <i class="bi bi-card-text"></i>
+                                        Ver ficha
+
+                                    </button>
+
+                                    <button type="button"
+                                            class="btn btn-outline-secondary btn-sm"
+                                            data-bs-toggle="tooltip"
+                                            data-bs-title="Conoce nuestras dinámicas de entrenamiento">
+
+                                        <i class="bi bi-info-circle"></i>
+
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            
+            <div class="tab-pane fade" id="actividades" role="tabpanel">
+
+                <h3 class="h4 fw-bold mb-4">
+                    <i class="bi bi-stars"></i>
+                    Diversión y bienestar
+                </h3>
+
+                <div class="row g-4">
+
+
+                    
+                    <div class="col-12 col-md-6 col-lg-4">
+
+                        <div class="card h-100 shadow-sm">
+
+                            <img src="img/portada2.jpg"
+                                 class="card-img-top tarjeta-img"
+                                 alt="Perro disfrutando de actividades recreativas">
+
+                            <div class="card-body d-flex flex-column">
+
+                                <h5 class="card-title text-uppercase fw-bold">
+                                    Juegos con pelotas
+                                </h5>
+
+                                <p class="card-text text-muted">
+                                    Actividades recreativas que estimulan el movimiento, la interacción y la diversión.
+                                </p>
+
+                                <div class="mt-auto">
+
+                                    <button type="button"
+                                            class="btn btn-success btn-sm"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#fichaModal"
+                                            data-titulo="Juegos con pelotas"
+                                            data-imagen="img/portada2.jpg"
+                                            data-descripcion="Los juegos con pelotas permiten que los perros participen en dinámicas recreativas que estimulan su movimiento y favorecen experiencias divertidas."
+                                            data-icono="bi-balloon-fill">
+
+                                        <i class="bi bi-card-text"></i>
+                                        Ver ficha
+
+                                    </button>
+
+                                    <button type="button"
+                                            class="btn btn-outline-secondary btn-sm"
+                                            data-bs-toggle="tooltip"
+                                            data-bs-title="Actividades recreativas con pelotas">
+
+                                        <i class="bi bi-info-circle"></i>
+
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="col-12 col-md-6 col-lg-4">
+
+                        <div class="card h-100 shadow-sm">
+
+                            <img src="img/agility.jpg"
+                                 class="card-img-top tarjeta-img"
+                                 alt="Perro realizando un recorrido de obstáculos">
+
+                            <div class="card-body d-flex flex-column">
+
+                                <h5 class="card-title text-uppercase fw-bold">
+                                    Recorridos y laberintos
+                                </h5>
+
+                                <p class="card-text text-muted">
+                                    Recorridos recreativos que permiten explorar diferentes espacios y desarrollar habilidades.
+                                </p>
+
+                                <div class="mt-auto">
+
+                                    <button type="button"
+                                            class="btn btn-success btn-sm"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#fichaModal"
+                                            data-titulo="Recorridos y laberintos"
+                                            data-imagen="img/agility.jpg"
+                                            data-descripcion="Los recorridos y laberintos son actividades que permiten a los perros explorar, desplazarse y participar en dinámicas recreativas."
+                                            data-icono="bi-signpost-split-fill">
+
+                                        <i class="bi bi-card-text"></i>
+                                        Ver ficha
+
+                                    </button>
+
+                                    <button type="button"
+                                            class="btn btn-outline-secondary btn-sm"
+                                            data-bs-toggle="tooltip"
+                                            data-bs-title="Explora nuestras actividades de recorrido">
+
+                                        <i class="bi bi-info-circle"></i>
+
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="col-12 col-md-6 col-lg-4">
+
+                        <div class="card h-100 shadow-sm">
+
+                            <img src="img/portada2.jpg"
+                                 class="card-img-top tarjeta-img"
+                                 alt="Perro disfrutando de actividades en piscina">
+
+                            <div class="card-body d-flex flex-column">
+
+                                <h5 class="card-title text-uppercase fw-bold">
+                                    Actividades en piscina
+                                </h5>
+
+                                <p class="card-text text-muted">
+                                    Experiencias recreativas en el agua para que los perros disfruten de una actividad diferente.
+                                </p>
+
+                                <div class="mt-auto">
+
+                                    <button type="button"
+                                            class="btn btn-success btn-sm"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#fichaModal"
+                                            data-titulo="Actividades en piscina"
+                                            data-imagen="img/portada2.jpg"
+                                            data-descripcion="Las actividades en piscina ofrecen experiencias recreativas en el agua, siempre considerando las características y comodidad de cada perro."
+                                            data-icono="bi-water">
+
+                                        <i class="bi bi-card-text"></i>
+                                        Ver ficha
+
+                                    </button>
+
+                                    <button type="button"
+                                            class="btn btn-outline-secondary btn-sm"
+                                            data-bs-toggle="tooltip"
+                                            data-bs-title="Conoce nuestras actividades acuáticas">
+
+                                        <i class="bi bi-info-circle"></i>
+
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<div class="modal fade" id="fichaModal" tabindex="-1"
+     aria-labelledby="fichaModalLabel" aria-hidden="true">
+
+    <div class="modal-dialog modal-dialog-centered">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+
+                <h5 class="modal-title fw-bold" id="fichaModalLabel">
+                    Ficha del servicio
+                </h5>
+
+                <button type="button" class="btn-close"
+                        data-bs-dismiss="modal" aria-label="Cerrar">
+                </button>
+
+            </div>
+
+            <div class="modal-body">
+
+                <img src="" id="modalImagen"
+                     class="img-fluid rounded mb-3 w-100"
+                     style="height:230px; object-fit:cover;"
+                     alt="Imagen del servicio">
+
+                <h4 class="fw-bold" id="modalTitulo"></h4>
+
+                <p class="text-muted" id="modalDescripcion"></p>
+
+                <div class="alert alert-success mb-0">
+                    <i class="bi bi-heart-fill"></i>
+                    En Amigo Dog buscamos que cada experiencia sea positiva para tu mejor amigo.
+                </div>
+
+            </div>
+
+            <div class="modal-footer">
+
+                <a href="contactos.html" class="btn btn-success">
+                    <i class="bi bi-envelope"></i>
+                    Consultar servicio
+                </a>
+
+                <button type="button" class="btn btn-outline-secondary"
+                        data-bs-dismiss="modal">
+                    Cerrar
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- FOOTER -->
+<footer class="pie text-center text-white p-4">
+
+    <p class="mb-2">
+        &copy; 2026 Amigo Dog. Tu mejor amigo en las mejores manos.
+    </p>
+
+    <a href="https://x.com/Escuela_Perros" target="_blank" rel="noopener noreferrer" aria-label="X">
+        <i class="bi bi-twitter-x"></i>
+    </a>
+
+    <a href="https://www.facebook.com/share/18e3Pw54XY/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+        <i class="bi bi-facebook"></i>
+    </a>
+
+    <a href="https://www.instagram.com/escuelacaninaasty?vrfl=MWcydzczY296Zzl2NA==" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+        <i class="bi bi-instagram"></i>
+    </a>
+
+    <a href="https://www.tiktok.com/@roel7849?_r=1&amp;_t=ZS-9AmHIoZy7rI" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+        <i class="bi bi-tiktok"></i>
+    </a>
+
+</footer>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+<script>
+
+    
+    const elementosTooltip = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+
+    elementosTooltip.forEach(elemento => {
+        new bootstrap.Tooltip(elemento);
+    });
+
+
+  
+    const elementosPopover = document.querySelectorAll('[data-bs-toggle="popover"]');
+
+    elementosPopover.forEach(elemento => {
+        new bootstrap.Popover(elemento);
+    });
+
+
+    
+    const fichaModal = document.getElementById('fichaModal');
+
+    fichaModal.addEventListener('show.bs.modal', function (event) {
+
+        const boton = event.relatedTarget;
+
+        const titulo = boton.getAttribute('data-titulo');
+        const imagen = boton.getAttribute('data-imagen');
+        const descripcion = boton.getAttribute('data-descripcion');
+
+        document.getElementById('modalTitulo').textContent = titulo;
+        document.getElementById('modalImagen').src = imagen;
+        document.getElementById('modalImagen').alt = titulo;
+        document.getElementById('modalDescripcion').textContent = descripcion;
+
+    });
+
+</script>
+
+
+\</body> \</html>
